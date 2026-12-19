@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mychelleassis.com.br/sitemap.xml
